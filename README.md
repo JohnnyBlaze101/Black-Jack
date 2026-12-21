@@ -28,7 +28,7 @@ BlackJack/
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/BlackJack.git](https://github.com/YOUR-USERNAME/BlackJack.git)
+   git clone [https://githubJohnnyBlaze101/Black-Jack.git](https://github.com/JohnnyBlaze101/Black-Jack.git)
    cd BlackJack
    ```
 2. Run the game:
